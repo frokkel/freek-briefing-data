@@ -1,0 +1,237 @@
+{
+ "updated": "2026-12-02T17:35:00+01:00",
+ "updates": [
+  {
+   "taskId": "RGs0UTZGdjBDUEU1ZjRQUA",
+   "list": "My Tasks",
+   "title": "Skill sprint schaatsen (deadline 17-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-17",
+   "notes": "Deadline: 2026-12-17."
+  },
+  {
+   "taskId": "aktBWml4bmtoc0RHRGE4ag",
+   "list": "My Tasks",
+   "title": "Iris mailen (deadline 01-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-01",
+   "notes": "Deadline: 2026-12-01."
+  },
+  {
+   "taskId": "RTBHQnZ4NS1ZbkNmMjRibw",
+   "list": "My Tasks",
+   "title": "Uren Master Open Dag declareren (deadline 02-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-02",
+   "notes": "Deadline: 2026-12-02."
+  },
+  {
+   "taskId": "ZU03dU9iQlhlTUd6MUsteQ",
+   "list": "My Tasks",
+   "title": "Met Nathan afspreken over visual mobiliteit en CO2 (deadline 02-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-02",
+   "notes": "Verzoek via Rosemarie voor duurzaamheidspagina. Deadline: 2026-12-02."
+  },
+  {
+   "taskId": "bFRwOG4xMlNBMWkzMGdtRw",
+   "list": "My Tasks",
+   "title": "Kerstgroet-scherm Refter maken voor kerstdiner (deadline 02-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-02",
+   "notes": "Voorbeeld vorig jaar in mail Rosemarie. Deadline: 2026-12-02."
+  },
+  {
+   "taskId": "R3pRZVdCclp6S1NMQ05teg",
+   "list": "My Tasks",
+   "title": "Inzetbaarheid voorlichtingen 4 en 5 februari doorgeven (deadline 03-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-03",
+   "notes": "Link geldig tot do 3 dec 13:00. Deadline: 2026-12-03."
+  },
+  {
+   "taskId": "dDNONEc4ZHZjUXFYRGhKTw",
+   "list": "My Tasks",
+   "title": "Best kept secret (deadline 28-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-28",
+   "notes": "Deadline: 2026-11-28."
+  },
+  {
+   "taskId": "SS1FYUpkZDNab1duc0p4MA",
+   "list": "My Tasks",
+   "title": "Skill Sprint Plica Vocalis bevestigen voor 9 december (deadline 30-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-30",
+   "notes": "Concept staat klaar in Gmail. Deadline: 2026-11-30."
+  },
+  {
+   "taskId": "X3pqalZxQWpiQmIycEhKTw",
+   "list": "My Tasks",
+   "title": "Filmtips sturen aan Antarctica-onderzoekers (met Lisanne) (deadline 30-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-30",
+   "notes": "Concept staat klaar in Gmail. Deadline: 2026-11-30."
+  },
+  {
+   "taskId": "WjNGcXlpQnNZRERRSV9aaA",
+   "list": "My Tasks",
+   "title": "Sleutel ophalen bij SSHN-kantoor (ID-bewijs mee) (deadline 27-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-27",
+   "notes": "Deadline: 2026-11-27."
+  },
+  {
+   "taskId": "YXRCY1VaYkM5X18tYUViNw",
+   "list": "My Tasks",
+   "title": "Week brief sturen (deadline 07-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-07",
+   "notes": "Deadline: 2026-12-07."
+  },
+  {
+   "taskId": "NXhxWmVUYVRCQW9WYm5BOQ",
+   "list": "My Tasks",
+   "title": "Gitaar kopen (deadline 26-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-26",
+   "notes": "Deadline: 2026-11-26."
+  },
+  {
+   "taskId": "SkNGRzZxa1J0MkZXYXBBZA",
+   "list": "My Tasks",
+   "title": "Pilot onderzoeksvideo Soha oppakken met Lisanne (deadline 30-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-30",
+   "notes": "Thomas geeft akkoord; voorkeur voor pilot met student als presentator. Deadline: 2026-11-30."
+  },
+  {
+   "taskId": "UGdPTEd0UkRQbWNobmh5bQ",
+   "list": "My Tasks",
+   "title": "Squashwedstrijd laddercompetitie plannen of uitslag invoeren (deadline 28-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-28",
+   "notes": "Deadline: 2026-11-28."
+  },
+  {
+   "taskId": "aWhZV2pFWWgtYkl6aFpxZQ",
+   "list": "My Tasks",
+   "title": "Reageren op opmerking Thomas in Format_Kiesboom (deadline 27-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-27",
+   "notes": "Deadline: 2026-11-27."
+  },
+  {
+   "taskId": "blFsUkY2R2F4OEV4OTZERQ",
+   "list": "My Tasks",
+   "title": "Power Automate-flow Outlook naar Google Calendar herstellen (deadline 27-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-27",
+   "notes": "Flow faalde 34 keer in de afgelopen week. Deadline: 2026-11-27."
+  },
+  {
+   "taskId": "WHU2dDZlcW1zT3pVdFd5VA",
+   "list": "My Tasks",
+   "title": "I want your life, sure but (deadline 16-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-16",
+   "notes": "Deadline: 2026-11-16."
+  },
+  {
+   "taskId": "S2dOazhveU5vX2lIMngyag",
+   "list": "My Tasks",
+   "title": "Blueprint voor mondeling marketingcom inleveren (deadline 06-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-06",
+   "notes": "Deadline: 2026-12-06."
+  },
+  {
+   "taskId": "V25GX0NaeG0xZjFOTFN3Rw",
+   "list": "My Tasks",
+   "title": "Multimodal portfolio-opdracht week 4 inleveren (deadline 29-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-29",
+   "notes": "Datum afgeleid van week 2 en 3; check Brightspace. Deadline: 2026-11-29."
+  },
+  {
+   "taskId": "aWRVN3M5dXFXV0wwY2hGcQ",
+   "list": "My Tasks",
+   "title": "De etensbrochure opnieuw indelen (deadline 17-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-17",
+   "notes": "Deadline: 2026-11-17."
+  },
+  {
+   "taskId": "YzBtY0xsNE5WM3dTM1Rscg",
+   "list": "My Tasks",
+   "title": "Wetenschapsvideos (deadline 16-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-16",
+   "notes": "Deadline: 2026-11-16."
+  },
+  {
+   "taskId": "akV3RThDZDA5QWdiREhaMA",
+   "list": "My Tasks",
+   "title": "TikTok renamen (deadline 20-11)",
+   "due": "2026-12-02",
+   "deadline": "2026-11-20",
+   "notes": "Deadline: 2026-11-20."
+  },
+  {
+   "taskId": "bENBSXRucGNmcmcxc25rSw",
+   "list": "My Tasks",
+   "title": "Presentatie (deadline 17-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-17",
+   "notes": "Deadline: 2026-12-17."
+  },
+  {
+   "taskId": "bzlLRWkwdnk3REZXanBDdQ",
+   "list": "My Tasks",
+   "title": "Vlucht boeken (deadline 16-10)",
+   "due": "2026-12-02",
+   "deadline": "2026-10-16",
+   "notes": "Deadline: 2026-10-16."
+  },
+  {
+   "matchTitle": "Input Stijn verwerken in studentennieuwsbrief december",
+   "list": "My Tasks",
+   "title": "Input Stijn verwerken in studentennieuwsbrief december (deadline 03-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-03",
+   "notes": "Deadline: 2026-12-03."
+  },
+  {
+   "matchTitle": "Kerst-URL's vervangen in studentennieuwsbrief (NL en EN)",
+   "list": "My Tasks",
+   "title": "Kerst-URL's vervangen in studentennieuwsbrief (NL en EN) (deadline 03-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-03",
+   "notes": "Deadline: 2026-12-03."
+  },
+  {
+   "matchTitle": "Urenbriefje profielkeuze-workshop aanpassen en opnieuw indienen",
+   "list": "My Tasks",
+   "title": "Urenbriefje profielkeuze-workshop aanpassen en opnieuw indienen (deadline 03-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-03",
+   "notes": "Deadline: 2026-12-03."
+  },
+  {
+   "matchTitle": "After movie Sterker door de overgang maken",
+   "list": "My Tasks",
+   "title": "After movie Sterker door de overgang maken (deadline 07-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-07",
+   "notes": "Deadline: 2026-12-07."
+  },
+  {
+   "matchTitle": "Bericht Belastingdienst in MijnOverheid lezen",
+   "list": "My Tasks",
+   "title": "Bericht Belastingdienst in MijnOverheid lezen (deadline 03-12)",
+   "due": "2026-12-02",
+   "deadline": "2026-12-03",
+   "notes": "Deadline: 2026-12-03."
+  }
+ ]
+}

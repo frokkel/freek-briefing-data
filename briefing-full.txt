@@ -1,11 +1,11 @@
-Zondag 27 december · 05:40
-FOCUS: ZZ-cadeau vandaag regelen, morgen is het diner
+Maandag 28 december · 05:36
+FOCUS: ZZ-cadeau vóór 17:00 rond, daarna groepssessie voorbereiden
 
 ## Overzicht
-- Kans op buien, 5 tot 8 graden; Bruncharra om 11:30, daarna vrij
-- Cadeau voor ZZ-kerst regelen (kerstdiner morgen 17:00)
+- Bewolkt, 6 tot 10 graden, vanaf de middag regen; weekstart om 12:30, kerstdiner om 17:00
+- Cadeau voor ZZ-kerst regelen, het diner is vandaag om 17:00
 - Groepssessie Misinformatie en weerstand voorbereiden, filmen is wo 30 dec
-- Blueprint marketingcommunicatie afmaken, inleveren uiterlijk zo 3 jan 23:59
+- Urenbriefjes in CD Online afhandelen en MOD-uren van december invullen, uiterlijk do 31 dec
 
 ## Deadlines
 - 14-12 Content Sabine beoordelen voor day in the life (over tijd)
@@ -15,7 +15,7 @@ FOCUS: ZZ-cadeau vandaag regelen, morgen is het diner
 - 21-12 Iris antwoorden over MeetRSC, samen met Sylvain (over tijd)
 - 21-12 OM-overzicht voorjaar 2027 bekijken (over tijd)
 - 22-12 Fleur antwoorden over hulp bij day in the life (over tijd)
-- 23-12 Cadeau voor ZZ-kerst regelen (over tijd)
+- 23-12 Cadeau voor ZZ-kerst regelen (over tijd, diner vandaag)
 - 28-12 Groepssessie Misinformatie en weerstand voorbereiden
 - 30-12 Groepsvideo Misinformatie en weerstand filmen
 - 31-12 MOD-uren op urenbriefje december zetten
@@ -24,15 +24,16 @@ FOCUS: ZZ-cadeau vandaag regelen, morgen is het diner
 
 ## Taken
 - Cadeau voor ZZ-kerst regelen (23-12)
+- Groepssessie Misinformatie en weerstand voorbereiden (28-12)
+- Openstaande urenbriefjes in CD Online aanbieden of verwijderen (18-12)
 - Fleur antwoorden over hulp bij day in the life (22-12)
 - Iris antwoorden over MeetRSC, samen met Sylvain (21-12)
-- Openstaande urenbriefjes in CD Online aanbieden of verwijderen (18-12)
 - Content Sabine beoordelen voor day in the life (14-12)
 - Feedback Yara over weekbericht bekijken in Teams (18-12)
-- OM-overzicht voorjaar 2027 bekijken: jouw content (21-12)
-- Groepssessie Misinformatie en weerstand voorbereiden (28-12)
 - Groepsvideo Misinformatie en weerstand filmen (30-12)
+- MOD-uren op urenbriefje december zetten en datum doorgeven (31-12)
 - Blueprint mondeling Marketingcommunicatie inleveren (03-01)
 
 ## Nuttig om te weten
-- Nieuwe Google-login op een KPN TV+ Box, zaterdagavond 23:13; check of jij dit was
+- Sinds 23 december komt er geen persoonlijke mail meer binnen in Gmail; controleer de doorstuurregel in Outlook
+- De Zigbee-dongle voor Home Assistant wordt vandaag verwacht

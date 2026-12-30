@@ -1,22 +1,22 @@
-Dinsdag 29 december · 05:36
-FOCUS: groepssessie Misinformatie af, want morgen wordt er gefilmd
+Woensdag 30 december · 05:35
+FOCUS: eerst de drie inzetbaarheidslinks, daarna de groepsvideo filmen
 
 ## Overzicht
-- Wisselend bewolkt, 6 tot 9 graden, af en toe wat regen; geen afspraken
-- Robin vandaag een nieuwe videolink sturen, daarna is hij pas maandag weer aan het werk
-- Groepssessie Misinformatie en weerstand voorbereiden, filmen is morgen
-- Drie inzetbaarheidslinks van Fleur invullen, geldig tot wo 30 dec 15:00
+- Regenachtig, 6 tot 10 graden, matige zuidwestenwind; geen afspraken in de agenda
+- Drie inzetbaarheidslinks van Fleur invullen, geldig tot vandaag 15:00; de rondleidingen op 5 februari overlappen met college (13:30-15:15)
+- Groepsvideo Misinformatie en weerstand filmen; er staat geen tijd in de agenda
+- MOD-uren december en openstaande urenbriefjes afronden, uiterlijk morgen
 
 ## Deadlines
 - 14-12 Content Sabine beoordelen voor day in the life (over tijd)
-- 18-12 Inzetbaarheid Bachelor Open Dag 20 maart doorgeven (over tijd, nieuwe link geldig tot 30-12 15:00)
+- 18-12 Inzetbaarheid Bachelor Open Dag 20 maart doorgeven (over tijd, nieuwe link geldig tot vandaag 15:00)
 - 18-12 Openstaande urenbriefjes in CD Online afhandelen (over tijd, uiterlijk 31-12)
 - 18-12 Feedback Yara over weekbericht bekijken (over tijd)
 - 21-12 Iris antwoorden over MeetRSC, samen met Sylvain (over tijd)
 - 21-12 OM-overzicht voorjaar 2027 bekijken (over tijd)
 - 22-12 Fleur antwoorden over hulp bij day in the life (over tijd)
 - 28-12 Groepssessie Misinformatie en weerstand voorbereiden (over tijd)
-- 30-12 Inzetbaarheid Radboud Try-out 5 februari doorgeven, voor 15:00
+- 29-12 Inzetbaarheid Radboud Try-out 5 februari doorgeven, presentatie en rondleidingen (over tijd, link geldig tot vandaag 15:00)
 - 30-12 Groepsvideo Misinformatie en weerstand filmen
 - 31-12 MOD-uren op urenbriefje december zetten
 - 03-01 Blueprint mondeling Marketingcommunicatie inleveren, 23:59
@@ -25,20 +25,18 @@ FOCUS: groepssessie Misinformatie af, want morgen wordt er gefilmd
 - 05-01 Instructie I-kolom nieuwsbrief doornemen
 
 ## Taken
-- Groepssessie Misinformatie en weerstand voorbereiden (28-12)
+- Inzetbaarheid presentatie Radboud Try-out 5 februari doorgeven (29-12)
+- Inzetbaarheid rondleidingen Radboud Try-out 5 februari doorgeven (29-12)
 - Inzetbaarheid Bachelor Open Dag 20 maart doorgeven (18-12)
+- Groepssessie Misinformatie en weerstand voorbereiden (28-12)
+- Groepsvideo Misinformatie en weerstand filmen (30-12)
 - Openstaande urenbriefjes in CD Online aanbieden of verwijderen (18-12)
 - Fleur antwoorden over hulp bij day in the life (22-12)
 - Iris antwoorden over MeetRSC, samen met Sylvain (21-12)
-- Content Sabine beoordelen voor day in the life (14-12)
-- Feedback Yara over weekbericht bekijken in Teams (18-12)
-- Groepsvideo Misinformatie en weerstand filmen (30-12)
 - MOD-uren op urenbriefje december zetten en datum doorgeven (31-12)
 - Blueprint mondeling Marketingcommunicatie inleveren (03-01)
 
 ## Nuttig om te weten
-- Persoonlijke mail komt weer binnen in Gmail, ook die van 23 tot en met 28 december
-- De Zigbee-dongle voor Home Assistant is vertraagd, nu verwacht uiterlijk 30 december
-- Er komt vandaag een DHL-pakket van Amazon, waarschijnlijk door de brievenbus
-- Metricool zit aan de gratis maandlimiet van 20 posts, inplannen kan weer in januari
-- Plica Vocalis stelt woensdag 3 februari voor als filmdatum voor de Skill Sprint
+- India neemt het filmen over van Janneke, check de Teams-chat
+- Robin is pas maandag weer aan het werk; zorg dat de nieuwe videolink er dan staat
+- De Zigbee-dongle voor Home Assistant wordt uiterlijk vandaag verwacht
